@@ -1,3 +1,7 @@
+PPT LINK: https://drive.google.com/file/d/1CjP6l-HILIAmDt8Qg4g2Sra9LqN8o2Dw/view?usp=sharing 
+VIDEO LINK: https://drive.google.com/file/d/1h66Hbgtjx94-h8mK9lwZMvY5tUTLlox0/view?usp=sharing
+
+
 # 🏥 MedFlow AI – Offline Intelligent Symptom Triage Builder
 
 > An offline-first, customizable decision-tree-based triage system that enables frontline healthcare workers to perform structured, risk-scored patient assessment without internet dependency.
